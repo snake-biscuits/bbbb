@@ -24,7 +24,6 @@
 
 ## Dependencies
  * `ass`
- * `bff`
 
 
 ## Similar Tools
